@@ -1,0 +1,26 @@
+# نظام التشغيل
+.DS_Store
+Thumbs.db
+
+# Cursor / IDE
+.openclaw/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# أرشيفات
+*.zip
+*.rar
+
+# بيانات محلية
+kanz_data.json
+
+# ملفات حساسة - لا ترفع أبداً
+kanz-project/api/config.php
+
+# Android build
+android-app/build/
+android-app/.gradle/
+android-app/app/build/
+*.apk
