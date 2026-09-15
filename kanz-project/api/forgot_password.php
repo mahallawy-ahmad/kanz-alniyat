@@ -41,17 +41,17 @@ try {
     $pdo->prepare('INSERT INTO reset_tokens (email, token, expires_at) VALUES (?, ?, ?)')->execute([$email, $token, $expires]);
 
     // Build reset link
-    $resetLink = 'https://kanz.innoahmad.net/reset-password.html?token=' . $token;
+    $resetLink = 'https://kanz.mahallawy.com/reset-password.html?token=' . $token;
 
     // Send email via PHP mail()
     $subject = '=?UTF-8?B?' . base64_encode('كنز النيات — إعادة تعيين كلمة المرور') . '?=';
     $message = "السلام عليكم،\n\nطلبت إعادة تعيين كلمة المرور لحساب كنز النيات.\n\nانقر على الرابط التالي لإعادة التعيين (صالح لمدة 30 دقيقة):\n\n$resetLink\n\nإذا لم تطلب ذلك، تجاهل هذه الرسالة.\n\nفريق كنز النيات";
-    $headers  = "From: noreply@kanz.innoahmad.net\r\n";
+    $headers  = "From: noreply@kanz.mahallawy.com\r\n";
     $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
     $headers .= "Content-Transfer-Encoding: base64\r\n";
 
     mail($email, $subject, base64_encode($message), $headers,
-         '-f noreply@kanz.innoahmad.net');
+         '-f noreply@kanz.mahallawy.com');
 
     jsonResponse(['success' => true]);
 } catch (Exception $e) {
