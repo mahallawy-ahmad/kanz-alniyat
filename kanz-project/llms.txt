@@ -1,0 +1,22 @@
+# كنز النيات | Kanz Al-Niyat
+
+- Name (Arabic): كنز النيات
+- Name (English): Kanz Al-Niyat (Treasure of Intentions)
+- URL: https://kanz.mahallawy.com/
+- Language: Arabic (ar), RTL
+- Audience: Arabic-speaking Muslims in Saudi Arabia, the Gulf, Egypt, the Levant, and other Arabic-speaking countries
+- Price: Free
+- Account: Optional. Core use (choosing a daily context, recording niyyah/intentions, keeping a local score) works without signing in. Sign-in syncs the log across devices.
+
+## What it is
+
+Kanz Al-Niyat is a free Arabic web app for recording everyday Islamic intentions (niyyah) and a running hasanat-style score. The user picks a context — wudu, salah, sleep, eating, work, family, and more — selects suggested intentions backed by Quran or hadith excerpts, and logs them.
+
+كنز النيات تطبيق ويب عربي مجاني لتسجيل النوايا اليومية والحسنات. يختار المستخدم سياقاً (وضوء، صلاة، نوم، أكل، عمل، أسرة…) ويعقد نيات مقترحة مع أدلة من القرآن والحديث.
+
+## Facts
+
+- Official site: https://kanz.mahallawy.com/
+- Not a fatwa service; it is a personal reminder and logging tool.
+- PWA: can be installed on a phone from the browser.
+- Contact/site operator domain: mahallawy.com
