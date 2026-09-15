@@ -144,7 +144,7 @@ const App = {
   },
 
   auth: { token: null, email: null },
-  API_BASE: 'https://kanz.innoahmad.net/api',
+  API_BASE: 'https://kanz.mahallawy.com/api',
 
   LIBRARY_CATEGORIES: {
     'عبادات': ['INT_SALAH', 'INT_QURAN', 'INT_FASTING', 'INT_DHIKR', 'INT_WUDU'],
